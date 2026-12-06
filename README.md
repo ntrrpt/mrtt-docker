@@ -1,5 +1,4 @@
 ## via docker compose:
-46000
 ```yaml
 services:
   mrtt:
