@@ -5,7 +5,7 @@ services:
     container_name: mrtt
     image: mrtt:custom
     build:
-      context: https://github.com/ntrrpt/mrtt-docker.git
+      context: https://github.com/ntrrpt/docker-mrtt.git
     ports:
       # - "46000:46000/tcp"
       - "46000:46000/udp"
